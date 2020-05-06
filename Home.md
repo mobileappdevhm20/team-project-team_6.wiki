@@ -1,5 +1,5 @@
 # **EasyBill**
-Welcome to EasyBill, the free open-source app for managing all your Bills. 
+Welcome to EasyBill, the free open-source app for managing all your Bills. <br>
 The next step towards a more digitized world.
 
 ## Story Board
