@@ -4,7 +4,7 @@ The next step towards a more digitized world.
 
 ## Quick navigation
 
-[Use Cases](https://github.com/mobileappdevhm20/team-project-team_6/wiki/Use-Cases)
+* [Use Cases](https://github.com/mobileappdevhm20/team-project-team_6/wiki/Use-Cases)
 
 ## Story Board
 
