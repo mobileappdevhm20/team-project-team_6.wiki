@@ -12,3 +12,4 @@ As a user, I want to see a detailed view of one saved bill with all its informat
 
 As a user, I want to see all of my expenses over a certain time interval (e.g. week, month).
 
+As a user, I want to sort my bills according to certain values (date, expense, etc.)
