@@ -5,6 +5,7 @@ The next step towards a more digitized world.
 ## Quick navigation
 
 * [Use Cases](https://github.com/mobileappdevhm20/team-project-team_6/wiki/Use-Cases)
+* [User story mapping](https://miro.com/app/board/o9J_ksrA9qM=/)
 
 ## Story Board
 
