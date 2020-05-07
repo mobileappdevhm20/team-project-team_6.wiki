@@ -1,6 +1,5 @@
 # **EasyBill**
-Welcome to EasyBill, the free open-source app for managing all your Bills. <br>
-The next step towards a more digitized world.
+EasyBill is the free and open-source app for managing all your bills. It helps you digitalize, catalog and filter your bills and thus is the next step towards a more digitized world.
 
 ## Quick navigation
 
