@@ -1,18 +1,16 @@
-#### Must Have
+#### Must Have (MVP)
 
-- As a user, I want to scan bills so I save them in one app.
+- As a user, I want to scan bills.
 
-- As a user, I want to access all my save bills so I can see what bills I already scanned.
+- As a user, I want to save scanned bills.
 
-- As a user, I want to delete saved bills. 
+- As a user, I want to access saved bills to see it with all its information.
 
-- As a user, I want to see a detailed view of one saved bill with all its information.
+- As a user, I want to delete saved bills.
 
-#### Nice to Have
+- As a user, I want to order saved bills by certain values (e.g. time, sum).
 
-- As a user, I want to see all of my expenses over a certain time interval (e.g. week, month).
+- As a user, I want to filter saved bills by certain values (e.g. time, sum, products).
 
-- As a user, I want to sort my bills according to certain values (e.g. date, expense, etc.)
-
-- As a user, I want to filter my bills according to certain values (e.g. store, product, etc.)
+- As a user, I want to see various statistics of saved bills (e.g. expenses over time).
 
