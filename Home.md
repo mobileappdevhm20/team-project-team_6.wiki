@@ -5,6 +5,7 @@ EasyBill is the free and open-source app for managing all your bills. It helps y
 
 * [Use Cases](https://github.com/mobileappdevhm20/team-project-team_6/wiki/Use-Cases)
 * [User story mapping](https://miro.com/app/board/o9J_ksrA9qM=/)
+* [Figma Design](https://www.figma.com/file/U0r2xmu9Fyja9gI72Z8CTx/EasyBill)
 
 ## Story Board
 
@@ -12,7 +13,7 @@ EasyBill is the free and open-source app for managing all your bills. It helps y
 
 ## Figma Design
 
-https://www.figma.com/file/U0r2xmu9Fyja9gI72Z8CTx/EasyBill?node-id=0%3A1
+* [Figma Design](https://www.figma.com/file/U0r2xmu9Fyja9gI72Z8CTx/EasyBill)
 
 
 
