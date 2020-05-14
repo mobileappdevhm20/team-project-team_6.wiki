@@ -14,7 +14,7 @@
 
 - As a user, I want to see various statistics of all saved bills (e.g. expenses over time).
 
-#### Nice to have
+#### Nice to have (Future releases)
 
 - As a user, I want to have the option to register a user-account.
 
