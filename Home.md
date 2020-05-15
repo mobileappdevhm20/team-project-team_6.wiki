@@ -11,7 +11,7 @@ EasyBill helps you digitalize, catalog and filter your bills and thus is the nex
 
 ## Story Board
 
-![](https://github.com/mobileappdevhm20/team-project-team_6/blob/master/digital-bill-highres.png)
+![](https://github.com/mobileappdevhm20/team-project-team_6/blob/master/digital-bill-highres(1).png)
 
 
 
