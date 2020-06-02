@@ -1,7 +1,7 @@
 # **EasyBill**
 EasyBill is the free and open-source app for managing all your bills. 
 
-EasyBill helps you digitalize, catalog and filter your bills and thus is the next step towards a more digitized world. It uses optical character recognition to translate images of your bills into a digital format. This helps you to have a better overview on your spendings.
+EasyBill helps you digitize, catalog and filter your bills and thus is the next step towards a more digitized world. It uses optical character recognition to translate images of your bills into a digital format. This helps you to have a better overview on your spendings.
 
 ## Quick navigation
 
