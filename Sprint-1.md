@@ -1,0 +1,63 @@
+# Issues 
+
+* Access detailed bill through archive ([#3][i3]) 
+* Delete bill ([#4][i4]) 
+* Set up database for bills ([#8][i8]) 
+* Design suitable app icon ([#9][i9]) 
+* Create views according to figma design ([#11][i11]) 
+* Establish view navigation ([#12][i12]) 
+* Create the initial project structure ([#14][i14]) 
+* Create project structure ([#15][i15]) 
+* Development pipeline ([#16][i16]) 
+* Create archive from database ([#17][i17]) 
+
+[i8]: https://github.com/mobileappdevhm20/team-project-team_6/issues/8
+[i12]: https://github.com/mobileappdevhm20/team-project-team_6/issues/12
+[i16]: https://github.com/mobileappdevhm20/team-project-team_6/issues/16
+[i14]: https://github.com/mobileappdevhm20/team-project-team_6/issues/14
+[i9]: https://github.com/mobileappdevhm20/team-project-team_6/issues/9
+[i11]: https://github.com/mobileappdevhm20/team-project-team_6/issues/11
+[i15]: https://github.com/mobileappdevhm20/team-project-team_6/issues/15
+[i4]: https://github.com/mobileappdevhm20/team-project-team_6/issues/4
+[i3]: https://github.com/mobileappdevhm20/team-project-team_6/issues/3
+[i17]: https://github.com/mobileappdevhm20/team-project-team_6/issues/17
+
+# Important pull requests
+
+* feature/database -> develop ([#18][p18]) 
+* development pipeline -> develop ([#19][p19]) 
+* feature/design -> develop ([#22][p22]) 
+* database refactoring -> develop ([#25][p25]) 
+* feature/navigation -> develop ([#26][p26]) 
+* experimental/viewmodel -> develop ([#31][p31])
+
+[p18]: https://github.com/mobileappdevhm20/team-project-team_6/issues/18
+[p22]: https://github.com/mobileappdevhm20/team-project-team_6/issues/22
+[p26]: https://github.com/mobileappdevhm20/team-project-team_6/issues/26
+[p25]: https://github.com/mobileappdevhm20/team-project-team_6/issues/25
+[p19]: https://github.com/mobileappdevhm20/team-project-team_6/issues/19
+[p31]: https://github.com/mobileappdevhm20/team-project-team_6/issues/31
+
+# Conclusion
+
+1. Started with a sprint backlog of 11 Tasks
+2. Different components contributed by different team-members
+	2.1. Significant overhead in merging/keeping everything in sync
+3. Implementation has two Entities, three DAOs, a converter-class
+   and a Database-Singleton
+4. Implementation constists of five fragments, one of them, the archive,
+   uses a RecyclerView with an Adapter that's bound to the applications
+   ViewModel
+5. The applications ViewModel offers asynchronous (e.g. non-blocking) 
+   access to the database and is available through a factory
+6. There are Unit-tests for the database module
+7. The development pipeline is done with travis-ci and integrated into
+   github, enforces sane coding-standards and code-quality through 
+   linter-plugin
+8. Work was done in git-flwo, before merging features/improvements back
+   in a review was needed
+7. All 11 tasks have been finished
+	---> Result: a navigable app that has a database filled with some
+	     mock data
+	     
+Up next: Cleanup, polishing of UI, OCR, statistics, filter..
