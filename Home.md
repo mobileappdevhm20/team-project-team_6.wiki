@@ -9,10 +9,6 @@ EasyBill helps you digitize, catalog and filter your bills and thus is the next 
 * [User story mapping](https://miro.com/app/board/o9J_ksrA9qM=/)
 * [Figma Design](https://www.figma.com/file/U0r2xmu9Fyja9gI72Z8CTx/EasyBill)
 
-## Story Board
-
-We created our storyboard in StoryboardThat.
-![Storyboard](../media/res_img/digital-bill-highres.png "Storyboard")
 
 
 
