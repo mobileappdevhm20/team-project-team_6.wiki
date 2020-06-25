@@ -11,7 +11,7 @@ EasyBill helps you digitize, catalog and filter your bills and thus is the next 
 
 ## Story Board
 
-![](res_img/digital-bill-highres.png "Storyboard")
+![](../media/res_img/digital-bill-highres.png "Storyboard")
 
 
 
