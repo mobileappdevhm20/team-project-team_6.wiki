@@ -12,5 +12,7 @@ EasyBill helps you digitize, catalog and filter your bills and thus is the next 
 ## Presentation Sprint 2
 * [Presentation](https://docs.google.com/presentation/d/1wf3yfTHJB0L3PcxK-XFfCd5MGpaDMf2o59mraXSPPJg/edit?usp=sharing)
 
+## Presentation Final Sprint
+* [Presentation](https://docs.google.com/presentation/d/1pxYMHqUOo-GHRiyNZ0r_Xf_IzeQdcoOJ3_hO-iHNroI/edit#slide=id.g1f87997393_0_782)
 
 
